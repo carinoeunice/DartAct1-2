@@ -13,3 +13,4 @@ int calculateParameter(int width, int height, {bool isSquare = false}) {
     return 2 * (width + height);
   }
 }
+
